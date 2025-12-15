@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinterest Style Layout</title>
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/bootstrap.min.css.map">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+</head>
+<body>
+<div class="container">
+  <aside class="left-panell">
+   <nav class="vert-menu">    
+<div class="hover-item"><div class="navbar-icon" ><a href="#" title="Home"><i class="fa-brands fa-pinterest"style="color: red;"></i></a></div><div class="hover-title">Home</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-regular fa-house"></i></a></div><div class="hover-title">Home</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-regular fa-compass"></i></a></div><div class="hover-title menu-card fw-semibold fs-5" style="border-radius: 6px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); top:10px;overflow-y:scroll; height: 90vh; padding:20px; background-color: #fff;color: #000;">
+<p>Arts</p><p>Pets</p><p>Beauty</p><p>Design</p>
+<p>Food&Drink</p><p>Women's Fashion</p><p>Men's Fashion</p>
+<p>Home Decor</p><p>DIY</p><p>Quotes</p><p>Travel</p>
+</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-solid fa-table"></i></a></div><div class="hover-title">Your boards</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-regular fa-square-plus"></i></a></div><div class="hover-title">Create</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-regular fa-bell"></i></a></div><div class="hover-title">Update</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-regular fa-comment-dots"></i></a></div><div class="hover-title">Messages</div></div>
+<div class="hover-item"><div class="navbar-icon" ><a><i class="fa-regular fa-gears"></i></a></div><div class="hover-title">Settings&Support</div></div>
+</nav></aside>
+
+<main class="right-panell">
+<div class="top-bar always-on-top">
+<div class="search-wrapper">
+  
+    <i id="searchIcon" class="search-icon fa-solid fa-magnifying-glass" style="color: #828181;"></i>
+
+  <input type="text" id="searchInput" class="search-input" placeholder="Search">
+</div>
+
+
+<button class="btn top-button fs-6 fs-md-5 fs-lg-4"><div class="d-flex justify-content-center align-items-center 
+            rounded-circle text-black fw-bold user-profile"
+     style="width:30px; height:30px;font-size: 0.8em; background-color: rgb(186, 233, 250);">
+  R
+</div></button>
+<div class="notification-icon">
+  <button class="btn top-button not-icon fs-6 fs-md-5 fs-lg-4">
+   <i class="fa-solid fa-angle-down" style="font-size: 1em;color: #888;"></i>
+  </button></div>
+</div>
+
+
+<section class="main-cont">
+      <div class="masonry">
+  <div class="card text-white"><div class="pin"><img src="images/img1.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img2.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img3.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img4.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img5.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img6.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img7.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img8.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img9.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img10.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img11.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img12.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img13.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img14.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img15.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+    <div class="card text-white"><div class="pin"><img src="images/img16.jpg">
+            <div class="overlay"><button class="profile-btn btn fw-semibold">profile <i class="fa-solid fa-angle-down text-white"></i></button>
+               <button class="save-btn btn fw-semibold">Save</button><div class="icons icon-arrow rounded bg-white"><i class="fa-solid fa-arrow-up-from-bracket"></i><div class="overlay"></div>
+               </div> </div>  </div><div class="img-info d-flex flex-row gap-1 justify-content-between"><p class="image-title text-black"></p><p><i class="fa fa-ellipsis-h opacity-75"></i></p></div> </div>
+   
+     
+     
+              </div></section>
+
+</main>
+</div>
+<script>
+const searchWrapper = document.querySelector('.search-wrapper');
+const searchIcon = document.getElementById('searchIcon');
+const searchInput = document.getElementById('searchInput');
+
+searchIcon.addEventListener('click', () => {
+    searchInput.classList.add('active');
+    searchInput.focus();
+    searchIcon.classList.add('hideIt');
+});
+const navIcon = document.getElementsByClassName('navbar-icon');
+const title = document.getElementsByClassName('hovet-title');
+navIcon.addEventListener('hover',() => {
+title.classList.add('active');
+});
+
+</script>
+<script src="https://kit.fontawesome.com/58a839a3f3.js" crossorigin="anonymous"></script>
+ <script 
+  src="js/bootstrap.bundle.min.js">
+</script>
+</body>
+</html>
+

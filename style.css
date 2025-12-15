@@ -1,0 +1,324 @@
+html,body {
+  
+  margin: 0;
+  font-size: 14px;
+  font-family: 
+  -apple-system,
+  BlinkMacSystemFont,
+  "Segoe UI",
+  Roboto,
+  Helvetica,
+  Arial,
+  sans-serif;
+  width: 98vw;
+}
+.container{
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  min-height: 100vh;
+}
+.masonry {
+  column-count: 2;  
+  column-gap: 15px;
+  padding: 10px;
+  width: 100%;z-index: -1;
+  }
+
+
+.card {
+  border: 0;
+  break-inside: avoid;
+  margin-bottom: 10px;
+  overflow: hidden;
+ }
+.card:hover{
+  background-color: #fff;
+}
+.card img {
+  border-radius: 12px;
+  width: 100%;
+  display: block;
+}
+
+.card p {
+  padding: 10px;
+  margin: 0;
+  font-size: 14px;
+}
+.pin {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.pin img {
+  width: 100%;
+  display: block;
+}
+
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+
+.pin:hover .overlay {
+  opacity: 1;
+}
+.icon-arrow .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+.icon-arrow:hover .overlay{
+ background: rgba(0, 0, 0, 0.4);
+}
+.profile-btn:hover{
+background: rgba(0, 0, 0, 0.8);
+color: #fff;
+}
+button{
+  border-radius: 20px;
+  color: #fff;
+  }
+.save-btn {
+  position: absolute;
+  top: 12px;padding: 10px;
+  right: 12px;
+  background: #e60023;
+  color: #fff;border-radius: 20px;
+  }
+.save-btn:hover{
+   background: rgb(193, 21, 21);
+}
+.profile-btn{
+position: absolute;
+top: 10px;
+left: 10px;
+padding: 10px;
+background: none;
+border: none;border-radius: 20px;
+color: #fff;
+}
+.icons {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  gap: 10px;padding: 5px;
+}
+.overlay-btn {
+  overflow: hidden;
+}
+.btn-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+
+.overlay-btn:hover .btn-overlay {
+  opacity: 1;
+}
+
+.icons i {
+  
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+icons:hover{
+   background: rgb(190, 190, 190);
+}
+.pin img {
+  transition: transform 0.3s ease;
+}
+
+.pin:hover img {
+  transform: scale(1.05);
+}
+
+button {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.navbar-icon{
+text-align: center;
+width: 50px;
+height: 50px;padding: 10px 5px;
+border-radius: 15px;}
+.navbar-icon:hover{
+  cursor: pointer;
+  background-color: #efefef;
+}
+
+i{
+font-size: 24px;
+color: #000;
+}
+
+.right-panell{
+  flex: 1;
+  position: absolute;
+  inset:0;
+  margin-left: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;width: auto;
+    }
+.always-on-top{
+  z-index: 1;
+}
+.top-bar{
+ position: fixed;
+  width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 80px;padding: 5px;
+    background-color: #fff;
+}
+.main-cont{
+  width: 100%;
+  position: absolute;
+  top: 80px;
+}
+.notifications{
+  width: 45px;
+  height: 45px;border-radius: 50%;
+ display: flex;align-items: center;justify-content: center;
+}
+
+.search-wrapper{
+  display: flex;
+  flex-direction: row;align-items: center;justify-content: center;
+  width: fit-content;
+  height: 60px;
+  transition: width 0.3s ease;
+  position: relative;
+}
+.search-icon{
+opacity: 1;
+}
+.search-input{
+display: none;
+}
+.active{
+  display: block;
+  width: 60vw;
+  outline: 4px solid #56a0f4 ;
+}
+
+.hideIt{
+  display: none;
+  visibility: hidden;
+}
+
+.search-input {
+    height: 45px;
+    border: none;cursor: text;
+    background: #e6e6e6;
+    padding: 25px 15px;
+    font-size: 15px;
+    border-radius: 10px;
+    margin-left: -25px;
+}
+.search-input:focus{
+  outline: 4px solid #56a0f4 ;
+}
+
+.top-button{
+
+  padding:10px;
+  border: 0;cursor: pointer;
+  background: transparent;
+ }
+  .not-icon{
+  width: 30px;
+  padding: 5px;text-align: center;
+  
+ }
+  .top-button:hover{
+background: #ddd;cursor: pointer;
+}
+
+.hover-title{
+  background: #111;
+  color: #fff;
+  padding: 8px;
+  font-size: 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  pointer-events: none;opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+z-index: 9999;
+}
+
+
+.navbar-icon:hover+ .hover-title {
+ opacity: 1;
+} 
+
+.left-panell{z-index: 9999;
+width: 70px;position:fixed;left:0;height: 100vh;
+border-right: 1px solid rgb(4, 4, 4);
+  overflow-y:scroll;scrollbar-width: thin;overflow-x: hidden;
+
+}
+.vert-menu{
+  display: flex;width: 70px;
+  flex-direction: column;align-items: center;
+  gap: 35px;margin-top: 20px;
+  min-height: 100vh;
+ }
+ .hover-title{
+  position: fixed;left: 70px; width: auto;
+ }
+ .hover-item{
+  display: flex;}
+ 
+
+
+@media (max-width: 768px) {
+  .overlay {
+    opacity: 1;
+    background: transparent;
+  }
+}
+@media(min-width:499px){
+    .search-input{
+    display: block;
+    width: 70vw;
+  }
+  .search-icon{
+    opacity: 0;
+  }
+}
+@media (min-width:600px)
+  {
+    .masonry{
+      column-count: 3;
+    }
+    .search-input{
+      width: 75vw;
+    }
+  }
+  @media (min-width: 800px) {
+  .masonry { column-count: 4; }
+  .search-input{
+      width: 84vw;
+    }
+   
+} 
+
